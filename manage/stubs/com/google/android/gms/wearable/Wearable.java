@@ -1,0 +1,1 @@
+package com.google.android.gms.wearable; import com.google.android.gms.tasks.*; public class Wearable {public static native MessageClient getMessageClient(android.content.Context c);public static native CapabilityClient getCapabilityClient(android.content.Context c);}

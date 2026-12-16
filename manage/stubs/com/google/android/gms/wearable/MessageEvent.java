@@ -1,0 +1,1 @@
+package com.google.android.gms.wearable; import com.google.android.gms.tasks.*; public interface MessageEvent {String getSourceNodeId();String getPath();byte[] getData();}

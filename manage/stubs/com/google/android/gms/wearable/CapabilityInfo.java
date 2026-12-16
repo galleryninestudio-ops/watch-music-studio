@@ -1,0 +1,1 @@
+package com.google.android.gms.wearable; import com.google.android.gms.tasks.*; public interface CapabilityInfo {java.util.Set<Node> getNodes();}

@@ -1,0 +1,25 @@
+.class public final Landroidx/core/location/LocationManagerCompat;
+.super Ljava/lang/Object;
+.source "LocationManagerCompat.java"
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 50
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static isLocationEnabled(Landroid/location/LocationManager;)Z
+    .locals 0
+
+    .line 37
+    invoke-virtual {p0}, Landroid/location/LocationManager;->isLocationEnabled()Z
+
+    move-result p0
+
+    return p0
+.end method

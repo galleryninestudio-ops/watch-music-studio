@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="android_wear_capabilities">
+        <item>watch_music_bluetooth_receiver</item>
+        <item>watch_music_bluetooth_resume</item>
+        <item>watch_music_bluetooth_checkpoints</item>
+        <item>watch_music_wifi_v1</item>
+        <item>watch_music_offline_v2</item>
+        <item>watch_music_manage_v1</item>
+    </string-array>
+</resources>

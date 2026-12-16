@@ -1,0 +1,1 @@
+package com.google.android.gms.wearable; import com.google.android.gms.tasks.*; public abstract class CapabilityClient {public abstract Task<CapabilityInfo> getCapability(String name,int filter);}
